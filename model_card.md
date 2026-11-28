@@ -7,14 +7,17 @@ Classification binaire de sentiment des avis clients :
 - 1 : sentiment positif.
 
 ## Version
-Version MLflow :  1 (sentiment-model).
+- Modèle : sentiment-model
+- Version MLflow : 2
+- Commit du dataset enrichi : cd9f53e
 
 ## Dataset
-reviews.csv — jeu de données pédagogique.
-- 50 avis en français.
-- 25 avis positifs et 25 avis négatifs.
-- 37 exemples d'entraînement.
-- 13 exemples de test.
+reviews.csv — jeu de données pédagogique enrichi.
+- 199 avis en français.
+- 100 avis positifs et 99 avis négatifs.
+- 149 exemples d'entraînement.
+- 50 exemples de test.
+- Enrichissement reproductible via enrich_dataset.py.
 
 ## Method
 TF-IDF + Logistic Regression.
@@ -28,8 +31,8 @@ TF-IDF + Logistic Regression.
 - random_state = 42
 
 ## Metrics
-- Accuracy = 0.4615
-- F1 = 0.5333
+- Accuracy = 0.78
+- F1 = 0.80
 
 ## Quality Gates
 
@@ -37,34 +40,50 @@ TF-IDF + Logistic Regression.
 |---|---|---|---|
 | Unit tests | Tous critiques | Réussis | PASS |
 | Data tests | Règles du TP | Réussis | PASS |
-| Accuracy | >= 0.60 | 0.4615 | FAIL |
-| F1-score | >= 0.50 | 0.5333 | PASS |
+| Model tests | Règles du TP | Réussis | PASS |
+| Accuracy | >= 0.60 | 0.78 | PASS |
+| F1-score | >= 0.50 | 0.80 | PASS |
 | Coverage | >= 70% | 100% | PASS |
-| pip-audit | Aucune vulnérabilité | Aucune détectée localement | PASS |
 | Bandit | Aucun problème bloquant | 0 problème détecté | PASS |
+| pip-audit | Aucune vulnérabilité | Aucune détectée | PASS |
+
+Total : 11 tests réussis sur 11.
 
 ## Known limitations
-- Petit jeu de données pédagogique.
+- Jeu de données pédagogique de taille limitée.
 - Données principalement en français.
 - Présence d'avis synthétiques.
-- Performances insuffisantes en accuracy.
 - Évaluation non représentative d'un contexte industriel.
+- Jeux de test différents entre les versions 1 et 2,
+  limitant la comparaison directe des performances.
 
 ## Governance
-- validation_status = failed
-- approval_status = not approved
-- alias = candidate
+- validation_status = passed
+- approval_status = approved
+- aliases = candidate, champion
 - Environnements : development, staging, production.
-- Approbation humaine configurée pour la production.
+- Approbation humaine requise pour la production.
 - Déploiement limité à la branche main en production.
 
 ## Deployment decision
-Le modèle évalué est rejeté pour le déploiement en
-production, car son accuracy est inférieure au seuil
-minimal de 0.60.
+La version 1 a été rejetée en raison d'une accuracy
+inférieure au seuil minimal.
 
-Le pipeline CI/CD bloque les étapes de déploiement
-lorsque les Quality Gates ne sont pas satisfaites.
+La version 2 satisfait les Quality Gates pédagogiques.
+Elle a été approuvée et promue vers l'alias champion.
 
-Une nouvelle validation sera nécessaire avant toute
-promotion vers l'alias champion.
+Le workflow GitHub Actions #5 a validé les jobs :
+- quality : success
+- staging : success
+- production : success
+
+Le déploiement simulé en production a été effectué
+après approbation humaine.
+
+## Traceability
+Le modèle MLflow a été enregistré avant le commit
+du dataset enrichi. Le dataset utilisé est désormais
+versionné dans Git au commit cd9f53e.
+
+Le déploiement reste une simulation pédagogique,
+sans mise en service réelle du modèle.
