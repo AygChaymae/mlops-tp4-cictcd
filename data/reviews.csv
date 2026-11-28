@@ -1,51 +1,200 @@
 text,label
-"Ce produit est excellent et je le recommande",1
-"Tres bon produit et service rapide",1
+Tres belle finition du produit,1
+Perte de temps et d'argent,0
+Une experience client excellente,1
+Je ne racheterai pas cet article,0
+Le service est efficace et sympathique,1
+Une experience client horrible,0
+Produit conforme a la description,1
+Une experience positive,1
+Le vendeur est serieux et sympathique,1
+Produit inutilisable apres une semaine,0
+Le produit est mal assemble,0
+La livraison est catastrophique,0
+Tres satisfait du rapport qualite-prix,1
+Produit conforme a mes attentes,1
+Une experience vraiment satisfaisante,1
+Le produit est en parfait etat,1
+Je suis pleinement satisfait,1
+Produit performant et fiable,1
+La commande correspond a mes attentes,1
+Service de livraison mediocre,0
+Tres mauvaise qualite,0
+Un achat dont je suis pleinement satisfait,1
+Le produit est facile a utiliser,1
+Un service client incompetent,0
+Service rapide et professionnel,1
+Produit peu performant,0
+Un produit vraiment decevant,0
+Je recommande vivement ce produit,1
+Livraison en retard et emballage abime,0
+Le produit ne fonctionne plus,0
+La livraison a ete tres mal organisee,0
+Produit non conforme aux attentes,0
+Le service est catastrophique,0
+Produit beaucoup trop cher,0
+Le produit repond parfaitement a mes besoins,1
+La qualite depasse mes attentes,1
+Service client deplorable,0
+Je recommande ce vendeur,1
+Une commande recue rapidement,1
+Excellent choix pour ce prix,1
+Je deconseille fortement ce vendeur,0
+Produit de mauvaise qualite,0
+Service client sympathique et efficace,1
+Le prix est excessif pour cette qualite,0
+Tres mauvaise experience avec ce vendeur,0
+Tres bon service apres vente,1
+Produit inutilisable et decevant,0
+Le vendeur ne repond pas aux messages,0
+Livraison beaucoup trop lente,0
+Produit efficace et facile a installer,1
+Un produit efficace et de bonne qualite,1
+Tres satisfait de mon achat,1
+Une qualite vraiment satisfaisante,1
+Article conforme et fonctionnel,1
+Je suis ravi du service,1
+Un achat que je regrette fortement,0
+Une excellente surprise,1
+Tres insatisfait de cette commande,0
+Le produit presente un defaut majeur,0
+Une prestation catastrophique,0
+Produit defectueux des la reception,0
+Une qualite remarquable,1
+Service client horrible,0
+Produit defectueux et inutilisable,0
+Un produit fiable au quotidien,1
+Livraison tardive et produit endommage,0
+Tres heureux de cet achat,1
+Je suis totalement insatisfait,0
+Livraison en retard de plusieurs jours,0
+La qualite est vraiment excellente,1
+Un produit que je trouve excellent,1
+Une commande incomplete,0
+Le produit est tombe en panne,0
+La commande est arrivee en parfait etat,1
+Je suis content du resultat,1
+Le produit fonctionne parfaitement,1
+Le service est vraiment mauvais,0
+Tres bonne experience avec ce vendeur,1
+Le service ne respecte pas ses engagements,0
 "Super qualite, je suis tres satisfait",1
-"Parfait, je racheterai sans hesiter",1
-"Excellent rapport qualite-prix",1
-"Tres satisfait de mon achat",1
-"Produit remarquable et facile a utiliser",1
-"La livraison etait rapide et efficace",1
-"Tres bonne experience globale",1
-"Je recommande vivement ce produit",1
+Un achat que je recommande,1
+Qualite insuffisante et prix excessif,0
+Le service a ete tres professionnel,1
+Le service apres vente est mauvais,0
+Service client lent et inefficace,0
+Je regrette cet achat,0
+Une livraison impeccable,1
+Une experience tres agreable,1
+Le produit presente plusieurs defauts,0
+Service fiable et rapide,1
+Un service professionnel et efficace,1
+Produit casse a l'arrivee,0
+Produit non fonctionnel,0
+Le produit est difficile a utiliser,0
+Produit remarquable et facile a utiliser,1
+Livraison rapide et produit impeccable,1
+Le produit ne correspond pas aux photos,0
+Excellent rapport qualite-prix,1
+Je suis content de mon achat,1
+Je recommande fortement cet article,1
+Le produit est arrive endommage,0
+Je suis insatisfait de la qualite,0
+Je deconseille cet article,0
 "Qualite mediocre, je suis decu",0
-"Produit casse a l'arrivee",0
-"Service client horrible",0
-"Mauvaise experience globale",0
-"Ne fonctionne pas correctement",0
-"Perte de temps et d'argent",0
-"Tres mauvaise qualite",0
-"Je deconseille fortement ce produit",0
-"Livraison en retard et emballage abime",0
-"Produit inutilisable et decevant",0
-"Excellent produit de tres bonne qualite",1
-"Je suis satisfait du service",1
-"Une experience tres agreable",1
-"Produit fiable et performant",1
-"Service client sympathique et efficace",1
-"Je recommande cet achat",1
-"Le produit fonctionne parfaitement",1
-"Livraison rapide et produit impeccable",1
-"Un achat vraiment satisfaisant",1
-"Tres bon service apres vente",1
-"Produit conforme a mes attentes",1
-"Une qualite remarquable",1
-"Je suis content de mon achat",1
-"Un service professionnel et efficace",1
-"Produit pratique et fiable",1
-"Produit defectueux et inutilisable",0
-"Je regrette cet achat",0
-"Service client tres mauvais",0
-"Produit de mauvaise qualite",0
-"Une experience vraiment decevante",0
-"Je ne recommande absolument pas",0
-"Le produit est tombe en panne",0
-"Livraison tardive et produit endommage",0
-"Un achat regrettable",0
-"Service apres vente catastrophique",0
-"Produit non conforme aux attentes",0
-"Qualite insuffisante et prix excessif",0
-"Je suis mecontent de mon achat",0
-"Un service lent et inefficace",0
-"Produit fragile et defectueux",0
+Excellent service apres vente,1
+Je suis satisfait de mon choix,1
+Service apres vente inexistant,0
+Ce produit est excellent et je le recommande,1
+Service lent et peu professionnel,0
+Service client irrespectueux,0
+Je recommande vivement cette marque,1
+Une livraison sans retard,1
+Le produit est parfait,1
+Service apres vente catastrophique,0
+La commande est arrivee tres tard,0
+Un achat vraiment satisfaisant,1
+Je ne recommande absolument pas,0
+Je suis vraiment decu de mon achat,0
+La qualite est insuffisante,0
+Tres decu du service,0
+Je recommande cet achat,1
+Produit fiable et performant,1
+Je ne recommande pas ce vendeur,0
+La commande ne correspond pas a mes attentes,0
+Je suis satisfait de la qualite,1
+Une prestation de grande qualite,1
+Produit simple et efficace,1
+Service client reactif et professionnel,1
+Une experience vraiment decevante,0
+Produit fragile et peu fiable,0
+Je suis mecontent de mon achat,0
+Produit confortable et pratique,1
+Le produit est tombe en panne rapidement,0
+Un achat regrettable,0
+Le produit est inutilisable,0
+"Parfait, je racheterai sans hesiter",1
+Service apres vente efficace,1
+Produit solide et tres pratique,1
+Produit casse apres quelques jours,0
+Une commande que je regrette,0
+Un produit mal concu,0
+Un achat inutile et couteux,0
+Produit fragile et defectueux,0
+La livraison est arrivee a temps,1
+Produit pratique et fiable,1
+La livraison etait rapide et efficace,1
+Produit de bonne fabrication,1
+Service de livraison excellent,1
+Un produit durable et performant,1
+Une livraison vraiment decevante,0
+Une mauvaise surprise,0
+Produit impeccable et fonctionnel,1
+Tres bonne experience globale,1
+Mauvaise experience globale,0
+"Achat reussi, je suis content",1
+Le produit est arrive en mauvais etat,0
+Je regrette cette commande,0
+Je deconseille fortement ce produit,0
+Un service client remarquable,1
+La qualite ne justifie pas le prix,0
+Une qualite tres mediocre,0
+Je regrette mon choix,0
+Produit defectueux et mal emballe,0
+Je suis agreablement surpris,1
+Livraison rapide et soignee,1
+Produit robuste et bien concu,1
+"Excellent produit, je suis ravi de mon achat",1
+Un vendeur peu serieux,0
+Tres bonne qualite de fabrication,1
+Un service lent et inefficace,0
+Je racheterai ce produit,1
+Je suis satisfait du service,1
+Le service client est excellent,1
+Je suis mecontent du resultat,0
+Un article de fabrication mediocre,0
+Une experience tres negative,0
+Service client tres mauvais,0
+Emballage abime et produit casse,0
+Une qualite vraiment deplorable,0
+Tres bon produit et service rapide,1
+Je recommande ce service sans hesitation,1
+Produit non conforme a la description,0
+Produit fragile et mal fabrique,0
+Une perte de temps et d'argent,0
+Tres satisfait de cette commande,1
+La qualite du produit est remarquable,1
+Tres bonne prestation,1
+Tres bon rapport qualite-prix,1
+Produit de qualite superieure,1
+Excellent article pour son prix,1
+Tres mauvaise prestation,0
+Excellent produit de tres bonne qualite,1
+Je suis decu du rapport qualite-prix,0
+Le produit fonctionne tres bien,1
+Livraison rapide et emballage soigne,1
+Ne fonctionne pas correctement,0
+Un achat tres utile,1
+Produit abime des la premiere utilisation,0
+Une commande sans aucun probleme,1
