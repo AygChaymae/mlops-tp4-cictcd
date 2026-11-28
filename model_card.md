@@ -7,7 +7,7 @@ Classification binaire de sentiment des avis clients :
 - 1 : sentiment positif.
 
 ## Version
-Version MLflow : à confirmer dans le Model Registry.
+Version MLflow :  1 (sentiment-model).
 
 ## Dataset
 reviews.csv — jeu de données pédagogique.
@@ -41,7 +41,7 @@ TF-IDF + Logistic Regression.
 | F1-score | >= 0.50 | 0.5333 | PASS |
 | Coverage | >= 70% | 100% | PASS |
 | pip-audit | Aucune vulnérabilité | Aucune détectée localement | PASS |
-| Bandit | Aucun problème bloquant | À confirmer | Non confirmé |
+| Bandit | Aucun problème bloquant | 0 problème détecté | PASS |
 
 ## Known limitations
 - Petit jeu de données pédagogique.
@@ -53,7 +53,7 @@ TF-IDF + Logistic Regression.
 ## Governance
 - validation_status = failed
 - approval_status = not approved
-- alias = à confirmer dans MLflow
+- alias = candidate
 - Environnements : development, staging, production.
 - Approbation humaine configurée pour la production.
 - Déploiement limité à la branche main en production.
