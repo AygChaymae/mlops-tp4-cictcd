@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-*
+
+# Local backup
+requirements_before_audit.txt
